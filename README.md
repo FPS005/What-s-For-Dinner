@@ -12,7 +12,7 @@
 
 <div align="center">
 
-[**👉 Visit Live Demo Here**](https://fps005.github.io/What-s-For-Dinner/)
+[**👉 Visit Live Demo Here**](https://mahmoudAboElmagd005.github.io/What-s-For-Dinner/)
 
 </div>
 
@@ -67,4 +67,4 @@ The project was built to practice JavaScript fundamentals such as Functions, Obj
 1. **Clone the repository:**
 
 ```text
-https://github.com/FPS005/What-s-For-Dinner.git
+https://github.com/mahmoudAboElmagd005/What-s-For-Dinner.git
